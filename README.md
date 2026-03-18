@@ -13,7 +13,7 @@ Programa em C para visualizar gráficos de parábolas (funções do 2º grau) us
 
 O projeto usa CMake com FetchContent, que baixa o raylib automaticamente:
 
-```bash
+```bashhttps://account.hackthebox.com/dashboard
 # Clone o repositório
 git clone https://github.com/Rrenew/Solver-de-Equacao-do-2-Grau.git
 cd Solver-de-Equacao-do-2-Grau
@@ -39,7 +39,6 @@ make clean
 ## Estrutura do Projeto
 
 - `main.c` - Programa principal com interface gráfica
-- `test.c` - Código de testes
 - `CMakeLists.txt` - Configuração CMake (gerencia dependências e compilação)
 - `Makefile` - Wrapper simples para compilar
 
