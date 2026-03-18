@@ -1,6 +1,7 @@
 # Solver de Equação do 2º Grau
 
-Programa em C para visualizar gráficos de parábolas (funções do 2º grau) usando raylib.
+Programa em C para visualizar gráficos de parábolas (funções do 2º grau) usando raylib. (meu primeiro projeto em C - iniciante)
+-> Basicamente um solucionador de equações de segundo grau em C utilizando raylib como ambiente grafico para as parabolas.
 
 ## Requisitos
 
